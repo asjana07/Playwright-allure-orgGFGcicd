@@ -1,6 +1,6 @@
 # Playwright Automation
 
-## Allure reports   Author : @asjaan07
+## Allure reports   Author : @asjana07
 
 Playwright writes Allure result files to `allure-results/` and keeps the existing
 HTML report in `playwright-report/`. Every test attaches one full-page screenshot
